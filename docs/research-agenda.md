@@ -1,0 +1,2 @@
+# Research agenda
+Research direction remains open pending joint selection (#3). Explore model architecture and selection, inference, context engineering, adaptation, evaluation, integration and LLMOps as knowledge domains, not sequential phases. Start with existing M1 hardware. Select experiments by relevance and current constraint. Compare alternatives on common tasks and disclose limitations; record unsuccessful experiments. No model, runtime or commercial reference is committed yet.

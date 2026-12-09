@@ -11,4 +11,11 @@ Explore how language models can be selected, operated, adapted, evaluated and in
 Weekly, goal-oriented sprints; a continuously prioritized GitHub issue backlog; regular review of objectives and constraints. Research, engineering and knowledge transfer progress together. Adopt the shared engineering baseline from [fruehlux](https://github.com/kemperfekt/fruehlux/blob/main/docs/factory.md), with research-specific quality goals. All subsequent file changes require branches and pull requests with owner approval before merge.
 
 ## Status
-Initial bootstrap. Governance, quality controls, research agenda and first experiment are pending. No benchmark or production-readiness claims are made.
+Initial governance documented; technical quality controls and first experiment are pending. No benchmark or production-readiness claims are made.
+
+## Working documents
+- [Agent instructions](AGENTS.md)
+- [Delivery workflow](CONTRIBUTING.md)
+- [Factory baseline](docs/factory.md)
+- [Quality strategy](docs/quality.md)
+- [Research agenda](docs/research-agenda.md)

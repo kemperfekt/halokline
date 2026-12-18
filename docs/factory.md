@@ -1,5 +1,5 @@
 # Factory baseline
-Source: [FrühLux factory](https://github.com/kemperfekt/fruehlux/blob/main/docs/factory.md), [ADR-0016](https://github.com/kemperfekt/fruehlux/blob/main/content/adr/0016-quality-baseline-across-projects.md). Review upstream before changing shared blocks; record same/adapted/diverging status and changes in same PR.
+Source: [FrühLux factory](https://github.com/kemperfekt/fruehlux/blob/main/docs/factory.md), [ADR-0016](https://github.com/kemperfekt/fruehlux/blob/main/docs/architecture/adr/0016-quality-baseline-across-projects.md). Review upstream before changing shared blocks; record same/adapted/diverging status and changes in same PR.
 | Block | Adoption | Implementation |
 |---|---|---|
 | Branch/PR, conventional commits, hygiene, ADRs, risk reporting | adapted: owner approves every merge | policy documented; enforcement pending |

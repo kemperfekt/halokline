@@ -1,0 +1,18 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets: never commit
+.env
+.env.*
+*.local.*
+secrets/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Scratch files
+tmp/
+*.log

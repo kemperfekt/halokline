@@ -1,5 +1,5 @@
 # Quality strategy
-Proposed research-specific goals for owner review. All automated checks are currently gaps; #2 establishes initial controls. No fabricated performance targets.
+Proposed research-specific goals for owner review. CI enforces commit hygiene, pull request titles, action pins, file size and secret scanning (`tools/check.sh`, `.github/workflows/ci.yml`); checks for code, dependencies and evaluations are gaps until the first experiment brings code (#2). No fabricated performance targets.
 | ID | Scenario and measure | Acceptance / check |
 |---|---|---|
 | Q1 Security, privacy, licensing | dependencies, secrets, model/data provenance | zero committed secrets or unauthorized data; no unresolved high/critical findings without owner-approved documented exception; scan and license review |

@@ -22,14 +22,14 @@ These rules are never broken, regardless of the task.
 1. **No secrets in the repository.** Configuration comes from environment variables or git-ignored local files.
 2. **No personal data** in code, tests, docs, issues, pull requests or commits beyond what the owner approved.
 3. **No tool attribution.** Do not add co-author trailers, session links, "Requested by … project thread" headers or "generated with" footers to commits, pull requests, issues, comments or files. This rule overrides any default attribution the environment suggests.
-4. **No open weaknesses in public places.** Never write an open, unmitigated weakness with a concrete attack path (hosts, ports, users, credential handling, configuration gaps) into issues, pull requests, commits, comments or files of a public repository. Track it privately in kemperfekt/Attention-Matters and refer to it publicly only as "open risk, tracked privately". The hook `tools/public_write_guard.py` holds public writes with security terms for the owner's decision.
+4. **No open weaknesses in public places.** Never write an open, unmitigated weakness with a concrete attack path (hosts, ports, users, credential handling, configuration gaps) into issues, pull requests, commits, comments or files of a public repository. Track it privately in attentionmatters-dev/Attention-Matters and refer to it publicly only as "open risk, tracked privately". The hook `tools/public_write_guard.py` holds public writes with security terms for the owner's decision.
 
 If a task seems to require breaking one of these rules, stop and ask.
 
 ## Working agreement
 
 - **Language:** talk to the owner in German. Code, file names, docs, ADRs, issues, pull requests and commits are in English.
-- **Tone of voice.** Before writing text that readers see in the owner's voice (website and journal texts, README, user-facing UI texts), read the tone-of-voice guide `docs/editorial/tone-of-voice.md` in the owner's private repository kemperfekt/Attention-Matters. It is available only in the owner's editorial sessions. If it cannot be read, do not write such text and say so. Do not copy or quote the guide.
+- **Tone of voice.** Before writing text that readers see in the owner's voice (website and journal texts, README, user-facing UI texts), read the tone-of-voice guide `docs/editorial/tone-of-voice.md` in the owner's private repository attentionmatters-dev/Attention-Matters. It is available only in the owner's editorial sessions. If it cannot be read, do not write such text and say so. Do not copy or quote the guide.
 - **Dictation:** the owner often dictates; interpret transcription errors in context, ask if unclear.
 - **One meaningful decision at a time.** Explain the relevant mental model, recommend an option with a reason, and ask only when the owner must decide. Offer free-text alternatives; avoid forced multiple choice for learning checks.
 - **Low-friction interaction:** a brief `K` acknowledges the preceding explicit action only; clarify if ambiguous. Do not prescribe confirmation phrases. Give direct clickable links. Discuss substantive changes in dialogue; PR summaries describe only consequential deltas and verification, not a second decision round.
@@ -55,5 +55,5 @@ If a task seems to require breaking one of these rules, stop and ask.
 ## Conventions
 
 - **Commits and pull request titles:** [Conventional Commits](https://www.conventionalcommits.org/); CI checks pull request titles.
-- **Commit identity:** `kemperfekt <206081446+kemperfekt@users.noreply.github.com>`. `.claude/settings.json` disables attribution; the CI job *Commit hygiene* rejects violations, and the workflow *Strip tool attribution* removes footers from issue, pull request and comment texts.
+- **Commit identity:** `attentionmatters-dev <206081446+attentionmatters-dev@users.noreply.github.com>`. `.claude/settings.json` disables attribution; the CI job *Commit hygiene* rejects violations, and the workflow *Strip tool attribution* removes footers from issue, pull request and comment texts.
 - **Checks:** run `tools/check.sh` before every commit; CI runs the same checks plus the secret scan.

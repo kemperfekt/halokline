@@ -33,8 +33,8 @@ Work iteratively against the nearest product or competence constraint, without f
 ## Commit identity and hygiene
 
 ```
-git config user.name  "kemperfekt"
-git config user.email "206081446+kemperfekt@users.noreply.github.com"
+git config user.name  "attentionmatters-dev"
+git config user.email "206081446+attentionmatters-dev@users.noreply.github.com"
 ```
 
 Commits and pull requests contain no tool attribution. Run `tools/check.sh` before pushing; it runs the same checks as CI.

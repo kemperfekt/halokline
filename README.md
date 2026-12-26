@@ -14,7 +14,7 @@ Bootstrap and project framing; no application or experimental results yet.
 - [Research plan and roadmap](docs/research/plan.md)
 - [Documentation map](docs/README.md)
 - [Contribution and learning workflow](CONTRIBUTING.md)
-- [Agent instructions](CLAUDE.md)
+- [Agent instructions](AGENTS.md)
 
 The Attention Matters software factory provides the engineering baseline. Changes require a pull request, green checks and owner approval.
 

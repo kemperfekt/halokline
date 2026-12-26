@@ -1,6 +1,6 @@
 # Shared building blocks
 
-halokline uses the shared building blocks of the Attention Matters software factory (private repository kemperfekt/Attention-Matters, ADR-0001). Set up from the project template on 2026-12-26. This list records each building block and whether it still matches the factory. Check it before changing a building block listed here, and update it in the same pull request.
+halokline uses the shared building blocks of the Attention Matters software factory (private repository attentionmatters-dev/Attention-Matters, ADR-0001). Set up from the project template on 2026-12-26. This list records each building block and whether it still matches the factory. Check it before changing a building block listed here, and update it in the same pull request.
 
 **Status:** *same* (identical to the factory), *adapted* (same principle, project-specific content), *diverging* (deliberately different), *pending* (not built yet).
 
